@@ -1,0 +1,27 @@
+{{ define "title" }}{{ if .IsHome }}Home{{ else }}{{ .Title }}{{ end }} | {{ .Site.Title }}{{ end }}
+
+{{ define "main" }}
+<div class="container">
+    <h1>{{ if .IsHome }}Welcome to Sugeng's Blog 🐺{{ else }}{{ .Title }}{{ end }}</h1>
+    
+    {{ if not .IsHome }}
+    <p>{{ .Content }}</p>
+    {{ end }}
+    
+    <div class="row">
+        {{ range .Pages }}
+        <div class="col-md-6 mb-3">
+            <div class="post-card">
+                <h2 class="post-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+                <div class="post-meta">
+                    {{ .Date.Format "January 2, 2006" }} • 
+                    {{ range .Params.tags }}<span>#{{ . }}</span> {{ end }}
+                </div>
+                <p>{{ .Summary | safeHTML }}</p>
+                <a href="{{ .RelPermalink }}" class="btn btn-sm btn-primary">Read More →</a>
+            </div>
+        </div>
+        {{ end }}
+    </div>
+</div>
+{{ end }}

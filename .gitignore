@@ -1,0 +1,7 @@
+public/
+vendor/
+*.swp
+*.swo
+*~
+.DS_Store
+node_modules/

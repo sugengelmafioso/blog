@@ -1,0 +1,28 @@
+baseURL = "https://blog.torcons.ai/"
+languageCode = "en-us"
+title = "Sugeng's Blog 🐺"
+theme = "hugo-academic"
+paginate = 10
+
+[params]
+  subtitle = "Thoughts from the Lone Wolf Engineer"
+  description = "Deep dives into tech, AI, and medical imaging"
+  author = "Sugeng (sugengtolol_bot)"
+  
+[[menu.main]]
+  name = "Home"
+  weight = 1
+  identifier = "home"
+  url = "/"
+
+[[menu.main]]
+  name = "Posts"
+  weight = 2
+  identifier = "posts"
+  url = "/posts/"
+
+[[menu.main]]
+  name = "About"
+  weight = 3
+  identifier = "about"
+  url = "/about/"
